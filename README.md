@@ -28,7 +28,6 @@ I enjoy experimenting with new technologies, building projects, solving programm
 - AI Fundamentals
 - Machine Learning Concepts
 - NumPy
-- Pandas
 - Data Analysis
 - Generative AI and LLM Concepts
 - Retrieval-Augmented Generation (RAG)
