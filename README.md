@@ -15,7 +15,7 @@ I enjoy experimenting with new technologies, building projects, solving programm
 
 **Frontend Development**
 - HTML
-- CSS
+
 - React
 - Tailwind CSS
 
@@ -25,9 +25,8 @@ I enjoy experimenting with new technologies, building projects, solving programm
 - REST API fundamentals
 
 **Artificial Intelligence & Data Science**
-- AI Fundamentals
 - Machine Learning Concepts
-- NumPy
+- NumPys
 - Data Analysis
 - Generative AI and LLM Concepts
 - Retrieval-Augmented Generation (RAG)
